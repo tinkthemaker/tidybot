@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TidyBot.Core/TidyBot.Core.csproj" />
+  <Project Path="TidyBot/TidyBot.csproj" />
+  <Project Path="TidyBot.Tests/TidyBot.Tests.csproj" />
+</Solution>

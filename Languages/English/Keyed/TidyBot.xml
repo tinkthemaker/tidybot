@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AB_SettingsCategory>TidyBot</AB_SettingsCategory>
+  <AB_SectionThreat>Raid &amp; Threat Controls</AB_SectionThreat>
+  <AB_DefaultAutoShelter>Auto-shelter new bots during threats</AB_DefaultAutoShelter>
+  <AB_ThreatMode>Threat detection mode: {0}</AB_ThreatMode>
+  <AB_ThreatModeAnyMap>Any hostile threat on map</AB_ThreatModeAnyMap>
+  <AB_ThreatModeProximity>Proximity only</AB_ThreatModeProximity>
+  <AB_ThreatRadius>Proximity threat radius: {0} cells</AB_ThreatRadius>
+  <AB_AllClearCooldown>All-clear cooldown: {0}s</AB_AllClearCooldown>
+
+  <AB_SectionBattery>Battery &amp; Charging</AB_SectionBattery>
+  <AB_IdleDrain>Idle drain: {0}/s</AB_IdleDrain>
+  <AB_CleanDrain>Cleaning drain: {0}/s</AB_CleanDrain>
+  <AB_ChargeRate>Charge rate: {0}/s</AB_ChargeRate>
+  <AB_LowPowerThreshold>Low battery threshold: {0}</AB_LowPowerThreshold>
+  <AB_ResumePowerThreshold>Resume battery threshold: {0}</AB_ResumePowerThreshold>
+  <AB_AllowFallbackCorners>Allow fallback charging near powered conduits</AB_AllowFallbackCorners>
+  <AB_FastRandomCorner>Use fast random corner search</AB_FastRandomCorner>
+
+  <AB_SectionRepair>Damage &amp; Repair Policy</AB_SectionRepair>
+  <AB_RepairStartHealth>Stop cleaning &amp; seek repair below: {0} HP</AB_RepairStartHealth>
+  <AB_ComponentRepairHealth>Require 1 component below: {0} HP</AB_ComponentRepairHealth>
+  <AB_DeferRepairDuringThreat>Defer field repairs during active threats</AB_DeferRepairDuringThreat>
+
+  <AB_SectionUI>UI &amp; Integration</AB_SectionUI>
+  <AB_ShowInScheduleTab>Also show bots in Schedule tab</AB_ShowInScheduleTab>
+
+  <AB_BatteryHeader>Battery — {0}</AB_BatteryHeader>
+  <AB_StatePaused>Paused</AB_StatePaused>
+  <AB_StateManualMove>Holding</AB_StateManualMove>
+  <AB_StateSheltering>Sheltering</AB_StateSheltering>
+  <AB_StateRecalled>Recalled</AB_StateRecalled>
+  <AB_StateLimpHome>Damaged</AB_StateLimpHome>
+  <AB_StateWaitRepair>Needs Repair</AB_StateWaitRepair>
+  <AB_StateCharging>Charging</AB_StateCharging>
+  <AB_StateCleaning>Cleaning</AB_StateCleaning>
+  <AB_StateIdle>Docked</AB_StateIdle>
+
+  <AB_GizmoRecallLabel>Recall</AB_GizmoRecallLabel>
+  <AB_GizmoRecallDesc>Recall this bot to its assigned home dock or safe area and hold until released.</AB_GizmoRecallDesc>
+  <AB_GizmoFleetRecallLabel>Recall All</AB_GizmoFleetRecallLabel>
+  <AB_GizmoFleetRecallDesc>Map-wide emergency recall: send every TidyBot on this map to its dock or safe area.</AB_GizmoFleetRecallDesc>
+  <AB_GizmoAutoShelterLabel>Auto-Shelter</AB_GizmoAutoShelterLabel>
+  <AB_GizmoAutoShelterDesc>Automatically retreat to dock or shelter area when hostile threats are detected.</AB_GizmoAutoShelterDesc>
+  <AB_GizmoMoveToLabel>Move To</AB_GizmoMoveToLabel>
+  <AB_GizmoMoveToDesc>Order this bot to move to a target cell and hold position until cleared or recalled.</AB_GizmoMoveToDesc>
+  <AB_GizmoSetHomeLabel>Set Home</AB_GizmoSetHomeLabel>
+  <AB_GizmoSetHomeDesc>Assign a preferred dock pad or indoor spot for charging, idle parking, and raid sheltering. Right-click to clear.</AB_GizmoSetHomeDesc>
+  <AB_GizmoClearHome>Clear Home Spot</AB_GizmoClearHome>
+  <AB_GizmoAreaLabel>Area: {0}</AB_GizmoAreaLabel>
+  <AB_GizmoAreaDesc>Set this bot's allowed area or choose a map-wide raid shelter area.</AB_GizmoAreaDesc>
+  <AB_AreaUnrestricted>Unrestricted</AB_AreaUnrestricted>
+  <AB_SetShelterAreaPrefix>Raid Shelter Area: {0}</AB_SetShelterAreaPrefix>
+  <AB_ShelterAreaFallback>Same as Allowed Area</AB_ShelterAreaFallback>
+  <AB_GizmoPauseLabel>Pause</AB_GizmoPauseLabel>
+  <AB_GizmoPauseDesc>Pause this bot in place without clearing its home assignment.</AB_GizmoPauseDesc>
+  <AB_GizmoPackLabel>Pack Up</AB_GizmoPackLabel>
+  <AB_GizmoPackDesc>Deactivate and pack this bot into a carrying case while preserving its identity, battery, health, and assignments.</AB_GizmoPackDesc>
+  <AB_GizmoActivateLabel>Deploy</AB_GizmoActivateLabel>
+  <AB_GizmoActivateDesc>Unpack and activate this TidyBot.</AB_GizmoActivateDesc>
+
+  <AB_DockStatusStandby>Standby (5W)</AB_DockStatusStandby>
+  <AB_DockStatusCharging>Charging bot (50W)</AB_DockStatusCharging>
+  <AB_RepairNotSafe>Unsafe during threat</AB_RepairNotSafe>
+  <AB_RepairNotStationary>Bot is moving</AB_RepairNotStationary>
+  <AB_RepairNoComponents>No components available</AB_RepairNoComponents>
+  <AB_InspectHomeSet>Home spot: {0}</AB_InspectHomeSet>
+  <AB_InspectHomeAuto>Home spot: Automatic</AB_InspectHomeAuto>
+  <AB_InspectPackedHealth>Condition: {0}</AB_InspectPackedHealth>
+  <AB_InspectPackedCharge>Battery: {0}</AB_InspectPackedCharge>
+</LanguageData>

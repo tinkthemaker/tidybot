@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <FleshTypeDef>
-    <defName>AutocleanerBotFlesh</defName>
+    <defName>TidyBotFlesh</defName>
     <corpseCategory>CorpsesMechanoid</corpseCategory>
     <damageEffecter>Damage_HitMechanoid</damageEffecter>
     <genericWounds>
@@ -12,7 +12,7 @@
   </FleshTypeDef>
 
   <BodyPartDef>
-    <defName>AutocleanerBotWheel</defName>
+    <defName>TidyBotWheel</defName>
     <label>wheel</label>
     <hitPoints>50</hitPoints>
     <frostbiteVulnerability>2</frostbiteVulnerability>
@@ -28,8 +28,8 @@
   </BodyPartDef>
 
   <BodyDef>
-    <defName>AutocleanerBotBody</defName>
-    <label>autocleaner bot</label>
+    <defName>TidyBotBody</defName>
+    <label>TidyBot</label>
     <corePart>
       <def>MechanicalThoraxCanManipulate</def>
       <customLabel>shell</customLabel>
@@ -40,22 +40,22 @@
       </groups>
       <parts>
         <li>
-          <def>AutocleanerBotWheel</def>
+          <def>TidyBotWheel</def>
           <customLabel>front left wheel</customLabel>
           <coverage>0.075</coverage>
         </li>
         <li>
-          <def>AutocleanerBotWheel</def>
+          <def>TidyBotWheel</def>
           <customLabel>front right wheel</customLabel>
           <coverage>0.075</coverage>
         </li>
         <li>
-          <def>AutocleanerBotWheel</def>
+          <def>TidyBotWheel</def>
           <customLabel>rear left wheel</customLabel>
           <coverage>0.075</coverage>
         </li>
         <li>
-          <def>AutocleanerBotWheel</def>
+          <def>TidyBotWheel</def>
           <customLabel>rear right wheel</customLabel>
           <coverage>0.075</coverage>
         </li>
