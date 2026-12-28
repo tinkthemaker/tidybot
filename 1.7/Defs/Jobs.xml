@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <WorkGiverDef>
+    <defName>BotWorkGiver_CleanFilth</defName>
+    <label>clean filth</label>
+    <giverClass>AutocleanerBot.WorkGiver_BotCleanFilth</giverClass>
+    <workType>Cleaning</workType>
+    <verb>clean</verb>
+    <gerund>cleaning</gerund>
+    <priorityInType>5</priorityInType>
+  </WorkGiverDef>
+
+  <WorkGiverDef>
+    <defName>BotWorkGiver_Repair</defName>
+    <label>repair autocleaner bot</label>
+    <giverClass>AutocleanerBot.WorkGiver_RepairBot</giverClass>
+    <workType>Construction</workType>
+    <priorityInType>35</priorityInType>
+    <verb>repair</verb>
+    <gerund>repairing</gerund>
+    <requiredCapacities>
+      <li>Manipulation</li>
+    </requiredCapacities>
+    <nonColonistsCanDo>true</nonColonistsCanDo>
+  </WorkGiverDef>
+
+  <JobDef>
+    <defName>BotJob_Clean</defName>
+    <driverClass>AutocleanerBot.JobDriver_CleanBatch</driverClass>
+    <reportString>cleaning TargetA.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>BotJob_GotoDock</defName>
+    <driverClass>AutocleanerBot.JobDriver_GotoDock</driverClass>
+    <reportString>returning to dock.</reportString>
+    <waitAfterArriving>0</waitAfterArriving>
+  </JobDef>
+
+  <JobDef>
+    <defName>BotJob_MoveToHold</defName>
+    <driverClass>AutocleanerBot.JobDriver_MoveToHold</driverClass>
+    <reportString>moving to position.</reportString>
+    <waitAfterArriving>0</waitAfterArriving>
+  </JobDef>
+
+  <JobDef>
+    <defName>BotJob_Charge</defName>
+    <driverClass>AutocleanerBot.JobDriver_ChargeBot</driverClass>
+    <reportString>recharging.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>BotJob_WaitForRepair</defName>
+    <driverClass>AutocleanerBot.JobDriver_WaitForRepair</driverClass>
+    <reportString>waiting for repair.</reportString>
+  </JobDef>
+
+  <JobDef>
+    <defName>BotJob_Repair</defName>
+    <driverClass>AutocleanerBot.JobDriver_RepairBot</driverClass>
+    <reportString>repairing TargetA.</reportString>
+  </JobDef>
+</Defs>

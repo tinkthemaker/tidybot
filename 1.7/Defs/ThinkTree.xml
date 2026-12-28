@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThinkTreeDef>
+    <defName>AutocleanerBot</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="ThinkNode_Subtree">
+          <treeDef>Downed</treeDef>
+        </li>
+        <li Class="AutocleanerBot.JobGiver_ManualMoveHold" />
+        <li Class="AutocleanerBot.JobGiver_EmergencyShelter" />
+        <li Class="AutocleanerBot.JobGiver_BotClean" />
+        <li Class="AutocleanerBot.JobGiver_BotDock" />
+        <li Class="AutocleanerBot.JobGiver_BotCharge" />
+        <li Class="AutocleanerBot.JobGiver_BotWaitForRepair" />
+        <li Class="JobGiver_Idle">
+          <ticks>120</ticks>
+        </li>
+        <li Class="JobGiver_IdleError" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+
+  <ThinkTreeDef>
+    <defName>AutocleanerBotConstant</defName>
+    <thinkRoot Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="JobGiver_FleePotentialExplosion" />
+        <li Class="ThinkNode_Subtree">
+          <treeDef>JoinAutoJoinableCaravan</treeDef>
+        </li>
+        <li Class="AutocleanerBot.JobGiver_BotHostilityResponse" />
+      </subNodes>
+    </thinkRoot>
+  </ThinkTreeDef>
+</Defs>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Autocleaner Bot</name>
+  <author>tinkthemaker</author>
+  <packageId>tinkthemaker.autocleanerbot</packageId>
+  <modVersion>1.0.0</modVersion>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+    <li>moont.dd.logicalfloors</li>
+  </loadAfter>
+  <incompatibleWith>
+    <li>automatic.autocleaner</li>
+    <li>reizov.autocleaner.continued</li>
+  </incompatibleWith>
+  <description>A clean-room RimWorld 1.7 autonomous cleaning robot built for safety, control, and visual polish. Features raid/threat auto-shelter, fleet recall, direct on-pawn Allowed Area &amp; Shelter Area controls, designated charging dock pads, Move To hold orders, accurate battery simulation, lossless ThingOwner pack-up storage, smart repair deferral, and fresh RimWorld-style industrial artwork. Concept inspired by AUTOMATIC1111's original Autocleaner; all code and art authored fresh.</description>
+</ModMetaData>

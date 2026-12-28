@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AutocleanerBot.Core/AutocleanerBot.Core.csproj" />
+  <Project Path="AutocleanerBot/AutocleanerBot.csproj" />
+  <Project Path="AutocleanerBot.Tests/AutocleanerBot.Tests.csproj" />
+</Solution>
