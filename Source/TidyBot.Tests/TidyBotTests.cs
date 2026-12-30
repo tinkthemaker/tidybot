@@ -130,6 +130,13 @@ public sealed class TidyBotTests
         Assert.True(File.Exists(previewPath), "Missing About/Preview.png");
         long sizeBytes = new FileInfo(previewPath).Length;
         Assert.True(sizeBytes > 0 && sizeBytes < 1_048_576, $"Preview.png must be under 1 MB (actual: {sizeBytes} bytes).");
+
+        string tidyBotXml = File.ReadAllText(Path.Combine(RepoRoot, "1.7", "Defs", "TidyBot.xml"));
+        Assert.Contains("<researchPrerequisite>MicroelectronicsBasics</researchPrerequisite>", tidyBotXml);
+        Assert.Contains("<li>TableMachining</li>", tidyBotXml);
+        Assert.Contains("<Steel>60</Steel>", tidyBotXml);
+        Assert.Contains("<Plasteel>10</Plasteel>", tidyBotXml);
+        Assert.Contains("<ComponentIndustrial>2</ComponentIndustrial>", tidyBotXml);
     }
 
     [Fact]

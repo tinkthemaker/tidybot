@@ -63,7 +63,7 @@
     <defName>TidyBotOutlet</defName>
     <thingClass>Building</thingClass>
     <label>tidybot charging tap</label>
-    <description>Transient inductive power draw spawned while an TidyBot recharges near a powered conduit.</description>
+    <description>Transient inductive power draw spawned while a TidyBot recharges near a powered conduit.</description>
     <category>Mote</category>
     <selectable>false</selectable>
     <altitudeLayer>Conduits</altitudeLayer>
@@ -175,7 +175,7 @@
       <soundMeleeMiss>Pawn_Melee_MechanoidBash_Miss</soundMeleeMiss>
     </race>
     <butcherProducts>
-      <Steel>25</Steel>
+      <Steel>30</Steel>
       <Plasteel>5</Plasteel>
       <ComponentIndustrial>1</ComponentIndustrial>
     </butcherProducts>
@@ -221,7 +221,7 @@
     <thingClass>ThingWithComps</thingClass>
     <category>Item</category>
     <label>TidyBot (packed)</label>
-    <description>A packed industrial floor-cleaning robot in a protective carrying case. Deploy it to activate autonomous cleaning, raid sheltering, and dock recharging.</description>
+    <description>A packed industrial floor-cleaning robot in a protective packing crate. Deploy it to activate autonomous cleaning, raid sheltering, and dock recharging.</description>
     <graphicData>
       <texPath>TidyBot/TidyBotItem</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -239,25 +239,26 @@
     <rotatable>false</rotatable>
     <pathCost>15</pathCost>
     <statBases>
-      <WorkToMake>24000</WorkToMake>
+      <WorkToMake>14000</WorkToMake>
       <MaxHitPoints>100</MaxHitPoints>
       <Mass>4</Mass>
       <Flammability>0.2</Flammability>
       <Beauty>-2</Beauty>
     </statBases>
     <costList>
-      <Steel>50</Steel>
+      <Steel>60</Steel>
       <Plasteel>10</Plasteel>
       <ComponentIndustrial>2</ComponentIndustrial>
     </costList>
     <recipeMaker>
       <unfinishedThingDef>TidyBotUnfinished</unfinishedThingDef>
-      <researchPrerequisite>Fabrication</researchPrerequisite>
+      <researchPrerequisite>MicroelectronicsBasics</researchPrerequisite>
       <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
       <skillRequirements>
-        <Crafting>12</Crafting>
+        <Crafting>6</Crafting>
       </skillRequirements>
       <recipeUsers Inherit="False">
+        <li>TableMachining</li>
         <li>FabricationBench</li>
       </recipeUsers>
     </recipeMaker>
