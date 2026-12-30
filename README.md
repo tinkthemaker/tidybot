@@ -1,15 +1,16 @@
 # TidyBot
 
-Clean-room RimWorld `1.7` (`net10.0`, C# 14, MIT) autonomous floor-cleaning robot with raid/threat safety, fleet recall controls, buildable floor charging docks, lossless `ThingOwner<Pawn>` pack-up storage, smart repair policies, and fresh RimWorld-style industrial sprites.
+TidyBot adds an autonomous floor-cleaning robot for RimWorld `1.7` (`net10.0`, C# 14, MIT). Inspired by AUTOMATIC1111's original *Autocleaner*; all code, XML defs, textures, and UI icons are written and drawn from scratch.
 
-Concept inspired by AUTOMATIC1111's original *Autocleaner*; all code, XML defs, textures, and UI icons are authored fresh.
+Build one at a machining table or fabrication bench after researching Microelectronics for 60 steel, 10 plasteel, and 2 industrial components. Disassembling a bot returns 30 steel, 5 plasteel, and 1 component.
 
-## Key Features
-- **Raid & Threat Auto-Shelter:** Automatically detects active hostile threats (map-wide or proximity mode) with an all-clear cooldown, aborts cleaning, suppresses field repairs, and retreats bots to their assigned Home Dock or Raid Shelter Area.
-- **Direct On-Pawn & Fleet Controls:** Battery/status gizmo, `Recall to Dock`, map-wide `Fleet Recall All`, `Auto-Shelter`, `Move To & Hold`, `Set Home Dock`, direct `Allowed Area` + `Raid Shelter Area` picker, silent `Pause / Resume`, and lossless `Pack Up`.
-- **Charging Dock Pad (`TidyBotDock`):** Standable `1×1` floor charging pad (`5W` standby / `50W` active charging) plus safe Allowed-Area-aware fallback corner charging.
-- **Accurate Battery & Storage Math:** `TickInterval`-driven `delta / 60f` math, hysteresis (`25%` low / `95%` resume), and `IThingHolder` + `ThingOwner<Pawn>` serialization (zero save loss on pack-up).
-- **Smarter Damage & Repair:** Damaged bots limp home to their dock instead of freezing in crossfire; light scratches repair without consuming a component; colonists defer field repairs during threats unless the bot is safely sheltered/docked.
+## What it does
+- Raid auto-shelter checks for active hostile threats (map-wide or within a configurable radius) with an all-clear cooldown. Bots stop cleaning, skip field repairs, and retreat to their home dock or raid shelter area.
+- Controls live on the pawn gizmo bar: battery and status card, `Recall`, map-wide `Recall All`, `Auto-Shelter`, `Move To`, `Set Home`, direct `Area` and raid shelter area picker, silent `Pause`, and `Pack Up`.
+- The `TidyBotDock` pad is a standable `1x1` floor charger (`5W` standby, `50W` charging). Without a dock, bots fall back to powered conduits inside their allowed area.
+- Battery drain and charging scale accurately by tick delta (`delta / 60f`) inside `TickInterval`, charging below `25%` and resuming at `95%`.
+- Packing a bot into its crate stores the pawn inside `ThingOwner<Pawn>` (`IThingHolder`), keeping its identity, charge, health, home spot, and settings across saves.
+- Damaged bots head back to a safe dock before stopping for repairs. Light scratches only need labor without using a component, and colonists defer field repairs during threats unless the bot is safely docked.
 
 ## Build & Test
 

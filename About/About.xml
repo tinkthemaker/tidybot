@@ -24,5 +24,14 @@
     <li>automatic.autocleaner</li>
     <li>reizov.autocleaner.continued</li>
   </incompatibleWith>
-  <description>A clean-room RimWorld 1.7 autonomous cleaning robot built for safety, control, and visual polish. Features raid/threat auto-shelter, fleet recall, direct on-pawn Allowed Area &amp; Shelter Area controls, designated charging dock pads, Move To hold orders, accurate battery simulation, lossless ThingOwner pack-up storage, smart repair deferral, and fresh RimWorld-style industrial artwork. Concept inspired by AUTOMATIC1111's original Autocleaner; all code and art authored fresh.</description>
+  <description>TidyBot adds an autonomous floor-cleaning robot for RimWorld 1.7 with controls for raids and emergencies.
+
+Build one at a machining table (or fabrication bench) after researching Microelectronics for 60 steel, 10 plasteel, and 2 components. It cleans filth inside your home area and its allowed zone without needing a mechanitor, bandwidth, or wastepack cleanup.
+
+- Raid auto-shelter: Bots stop cleaning and head back to their dock or raid shelter area when enemies show up, then wait for a configurable all-clear timer before going back to work.
+- Direct and fleet controls: Recall one bot, recall every bot on the map with one click, order a bot to hold a specific tile, pin a home spot, or pick its allowed area and raid shelter area from the gizmo bar.
+- 1x1 charging dock: Build a floor dock (5W standby, 50W charging) where you want bots to park, or let them charge near powered conduits inside their allowed area.
+- Smarter repairs and pack-up: Damaged bots head home before waiting for repairs, light scratches only need labor without using a component, and colonists skip unsafe field repairs during threats. Packing a bot back into its wooden crate keeps its charge, health, home spot, and settings across saves.
+
+Supports Odyssey (vacuum-immune) and dd.Logical Floors. Inspired by AUTOMATIC1111's original Autocleaner, written and drawn from scratch for RimWorld 1.7.</description>
 </ModMetaData>
