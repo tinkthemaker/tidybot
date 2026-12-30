@@ -25,6 +25,7 @@ public sealed class PawnTidyBot : Pawn
 
     private Thing? activeOutlet;
     private Building_BotDock? activeDock;
+    private bool initialized;
 
     private static readonly Texture2D IconRecallDock = ContentFinder<Texture2D>.Get("TidyBot/UI/RecallDock");
     private static readonly Texture2D IconRecallAll = ContentFinder<Texture2D>.Get("TidyBot/UI/RecallAll");
@@ -131,16 +132,18 @@ public sealed class PawnTidyBot : Pawn
     public override void SpawnSetup(Map map, bool respawningAfterLoad)
     {
         base.SpawnSetup(map, respawningAfterLoad);
-        if (!respawningAfterLoad)
+        if (!respawningAfterLoad && !initialized)
         {
             AutoShelterOnThreat = TidyBotMod.Config.DefaultAutoShelterOnThreat;
             Charge = MaxCharge;
+            initialized = true;
         }
     }
 
     public override void ExposeData()
     {
         base.ExposeData();
+        Scribe_Values.Look(ref initialized, "botInitialized", true);
         Scribe_Values.Look(ref Charge, "botCharge", 100f);
         Scribe_Values.Look(ref Paused, "botPaused", false);
         Scribe_Values.Look(ref RecalledToDock, "botRecalledToDock", false);
