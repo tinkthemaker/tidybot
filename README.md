@@ -1,5 +1,7 @@
 # TidyBot
 
+![TidyBot animated preview](Media/Preview.gif)
+
 TidyBot adds an autonomous floor-cleaning robot for RimWorld `1.7` (`net10.0`, C# 14, MIT). Inspired by AUTOMATIC1111's original *Autocleaner*; all code, XML defs, textures, and UI icons are written and drawn from scratch.
 
 Build one at a machining table or fabrication bench after researching Microelectronics for 60 steel, 10 plasteel, and 2 industrial components. Disassembling a bot returns 30 steel, 5 plasteel, and 1 component.
